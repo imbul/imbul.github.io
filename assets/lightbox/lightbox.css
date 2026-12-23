@@ -229,7 +229,8 @@ background-color: rgba(140, 92, 92, 0.5);
 }
 
 .lbcontainer {
-  position: static;
-  clear: both;
+  display: flex;
+  align-items: center;
+    gap: 0.5rem;
   z-index: 5010;
 }
