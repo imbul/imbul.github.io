@@ -21,16 +21,24 @@ object-fit: cover;
 /* Styles the lightbox, removes it from sight and adds the fade-in transition */
 
 .imgwrap{
-height: 100%;
-width: auto;
-position: absolute;
-float: none;
-top: 50%;
-left: 50%;
-margin-right: -50%;
+display:flex;
+align-items:center;
+gap: 0.5rem;
 transform: translate(-50%, -50%);
 -webkit-transform: translate(-50%, -50%);
 -moz-transform: translate(-50%, -50%);
+}
+
+.imgwrap img{
+    max-width:90vw;
+    max-height: 75vh;
+    height:auto;
+}
+
+.lbcaption {
+    max-width: 65ch;
+    margin:0;
+    text-align: center;
 }
 
 .lightbox-target {
