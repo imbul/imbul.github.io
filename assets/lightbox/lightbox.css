@@ -233,5 +233,6 @@ background-color: rgba(140, 92, 92, 0.5);
   align-items: center;
     flex-wrap: wrap;
     gap: 0.5rem;
+    padding-left: 0.5rem;
   z-index: 5010;
 }
